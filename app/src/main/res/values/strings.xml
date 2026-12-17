@@ -1,0 +1,3 @@
+<resources>
+    <string name="service_desc">Reads the order card and taps Accept when the order matches your rules.</string>
+</resources>
